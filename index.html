@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eimsys - Innovative Drohnentechnologie</title>
+  <style>
+    :root {
+      --bg1: #00091e;
+      --bg2: #061d47;
+      --text: #dce7ff;
+      --muted: #95a8cd;
+      --accent: #18d3ff;
+      --line: rgba(130, 155, 208, 0.24);
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; }
+    body {
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(ellipse at 50% -30%, #0b2e71 0%, transparent 50%),
+        repeating-linear-gradient(90deg, rgba(20,56,120,.16) 0 1px, transparent 1px 140px),
+        linear-gradient(180deg, #020914 0%, #041233 35%, #020b22 100%);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .topbar {
+      height: 72px;
+      border-bottom: 1px solid rgba(40, 80, 140, .45);
+      background: linear-gradient(180deg, rgba(8,14,28,.95), rgba(4,10,22,.92));
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(3px);
+    }
+
+    .container {
+      width: min(1280px, 100% - 72px);
+      margin: 0 auto;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .logo img { height: 52px; display: block; }
+
+    .menu {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      margin-left: auto;
+      margin-right: 26px;
+    }
+
+    .menu a {
+      color: #c5d3ef;
+      text-decoration: none;
+      font-size: 24px;
+      font-size: clamp(14px, 1.12vw, 17px);
+      opacity: .95;
+    }
+
+    .menu a:hover { color: #fff; }
+
+    .cta {
+      border: 1px solid rgba(33, 182, 255, .6);
+      color: #fff;
+      text-decoration: none;
+      background: linear-gradient(180deg, #0997ff, #00b6ff);
+      padding: 12px 24px;
+      border-radius: 2px;
+      font-weight: 600;
+      box-shadow: 0 0 22px rgba(0, 195, 255, .22) inset;
+      font-size: 15px;
+    }
+
+    main {
+      flex: 1;
+      min-height: calc(100vh - 72px - 240px);
+      background:
+        linear-gradient(180deg, transparent 0, transparent 12%, rgba(70,90,130,.12) 12%, rgba(70,90,130,.12) 30%, transparent 30%, transparent 100%);
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 42px 0 22px;
+      background: linear-gradient(180deg, rgba(2,10,28,.62), rgba(1,8,24,.9));
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 48px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+      font-size: 38px;
+      font-size: clamp(24px, 1.7vw, 32px);
+      font-weight: 700;
+    }
+
+    .brand-box {
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(180deg, #19b6ff, #0979dc);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-weight: 700;
+    }
+
+    h4 { margin: 0 0 14px; font-size: 22px; }
+    p, li { color: var(--muted); line-height: 1.65; margin: 0; }
+    ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+    .copyright { text-align: center; color: #7f93bd; margin-top: 16px; font-size: 14px; }
+
+    @media (max-width: 960px) {
+      .container { width: min(1280px, 100% - 32px); }
+      .menu { display: none; }
+      .logo img { height: 46px; }
+      .footer-grid { grid-template-columns: 1fr; gap: 26px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <a class="logo" href="#" aria-label="Eimsys Startseite">
+        <img src="assets/eimsys-logo.svg" alt="EIMSYS Logo" />
+      </a>
+      <nav class="menu" aria-label="Hauptnavigation">
+        <a href="#">Startseite</a>
+        <a href="#">Militärdrohnen</a>
+        <a href="#">Drohnenturm</a>
+      </nav>
+      <a class="cta" href="#">Kontakt</a>
+    </div>
+  </header>
+
+  <main></main>
+
+  <footer>
+    <div class="container" style="display:block;height:auto;">
+      <div class="footer-grid">
+        <section>
+          <div class="brand"><span class="brand-box">E</span> Eimsys</div>
+          <p>Führender Entwickler von fortschrittlichen<br/>Drohnenystemen für Verteidigung und Industrie.</p>
+        </section>
+
+        <section>
+          <h4>Produkte</h4>
+          <ul>
+            <li>Militärdrohnen</li>
+            <li>Drohnenturm</li>
+          </ul>
+        </section>
+
+        <section>
+          <h4>Kontakt</h4>
+          <ul>
+            <li>✉ info@eimsys.de</li>
+            <li>☎ +49 (0) 123 456 789</li>
+            <li>◎ Deutschland</li>
+          </ul>
+        </section>
+      </div>
+      <div class="copyright">© 2026 Eimsys GmbH. Alle Rechte vorbehalten.</div>
+    </div>
+  </footer>
+</body>
+</html>
